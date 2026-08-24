@@ -969,3 +969,181 @@ article > span {
     margin-top: 44px;
   }
 }
+
+/* Theme-specific palettes */
+.mode-professional {
+  --background: #f8f5ed;
+  --ink: #17324d;
+  --muted: #647487;
+  --accent: #e4a72c;
+  --line: #d9d6cc;
+  background:
+    radial-gradient(
+      circle at 90% 5%,
+      rgba(228, 167, 44, 0.15),
+      transparent 28rem
+    ),
+    #f8f5ed;
+}
+.mode-professional .nav {
+  border-bottom-color: #d9d6cc;
+}
+.mode-professional .hero-image {
+  background:
+    linear-gradient(140deg, rgba(23, 50, 77, 0.12), rgba(228, 167, 44, 0.18)),
+    url("https://images.unsplash.com/photo-1553778263-73a83bab9b0c?auto=format&fit=crop&w=1200&q=85")
+      center/cover;
+  box-shadow: 14px 14px 0 rgba(228, 167, 44, 0.2);
+}
+.mode-professional .primary {
+  background: #17324d;
+}
+.mode-professional .services {
+  background: #edf1f4;
+}
+.mode-professional .record-stats div {
+  border-top-color: #e4a72c;
+}
+.mode-professional .footer {
+  background: #17324d;
+  color: #f8f5ed;
+}
+.mode-professional .footer .eyebrow,
+.mode-professional .footer-bottom span {
+  color: #bac8d4;
+}
+.mode-professional .contact a {
+  color: #f3c45c;
+  border-bottom-color: rgba(248, 245, 237, 0.3);
+}
+
+.mode-powerhouse {
+  --background: #111820;
+  --ink: #f2f5ee;
+  --muted: #b5c0bd;
+  --accent: #c9f23d;
+  --line: rgba(242, 245, 238, 0.23);
+  background:
+    linear-gradient(125deg, rgba(201, 242, 61, 0.08), transparent 38%), #111820;
+}
+.mode-powerhouse .nav {
+  border-bottom-color: rgba(242, 245, 238, 0.23);
+}
+.mode-powerhouse .brand,
+.mode-powerhouse .hero h1,
+.mode-powerhouse .section-heading h2,
+.mode-powerhouse .record h2,
+.mode-powerhouse .credential strong,
+.mode-powerhouse .specialty strong,
+.mode-powerhouse .service-grid h3,
+.mode-powerhouse .record-stats strong {
+  color: #f2f5ee;
+}
+.mode-powerhouse .hero h1 {
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.mode-powerhouse .hero-image {
+  background:
+    linear-gradient(135deg, rgba(17, 24, 32, 0.2), rgba(201, 242, 61, 0.24)),
+    url("https://images.unsplash.com/photo-1553778263-73a83bab9b0c?auto=format&fit=crop&w=1200&q=85")
+      center/cover;
+  box-shadow: inset 0 -90px 100px rgba(17, 24, 32, 0.56);
+}
+.mode-powerhouse .mode-switcher {
+  background: rgba(242, 245, 238, 0.08);
+  border-color: rgba(242, 245, 238, 0.3);
+}
+.mode-powerhouse .mode-switcher button.active {
+  background: #c9f23d;
+  color: #111820;
+}
+.mode-powerhouse .primary {
+  background: #c9f23d;
+  color: #111820;
+}
+.mode-powerhouse .services {
+  background: #1a242d;
+}
+.mode-powerhouse .service-grid article {
+  border-color: rgba(242, 245, 238, 0.25);
+}
+.mode-powerhouse .service-grid p,
+.mode-powerhouse .record-stats span {
+  color: #b5c0bd;
+}
+.mode-powerhouse .footer {
+  background: #c9f23d;
+  color: #111820;
+}
+
+.mode-mentor {
+  --background: #f1eee5;
+  --ink: #30483f;
+  --muted: #6d7b71;
+  --accent: #d46f4d;
+  --line: #d4d8cd;
+  background:
+    radial-gradient(
+      circle at 12% 18%,
+      rgba(212, 111, 77, 0.13),
+      transparent 24rem
+    ),
+    #f1eee5;
+}
+.mode-mentor .nav {
+  border-bottom-color: #d4d8cd;
+}
+.mode-mentor .brand,
+.mode-mentor .hero h1,
+.mode-mentor .section-heading h2,
+.mode-mentor .record h2,
+.mode-mentor .credential strong,
+.mode-mentor .specialty strong,
+.mode-mentor .service-grid h3,
+.mode-mentor .record-stats strong {
+  color: #30483f;
+}
+.mode-mentor .hero h1,
+.mode-mentor .section-heading h2,
+.mode-mentor .record h2,
+.mode-mentor .footer h2 {
+  font-weight: 400;
+}
+.mode-mentor .hero-image {
+  background:
+    linear-gradient(145deg, rgba(48, 72, 63, 0.06), rgba(212, 111, 77, 0.25)),
+    url("https://images.unsplash.com/photo-1553778263-73a83bab9b0c?auto=format&fit=crop&w=1200&q=85")
+      center/cover;
+  border-radius: 0 0 88px 0;
+  box-shadow: 16px 16px 0 rgba(48, 72, 63, 0.12);
+}
+.mode-mentor .mode-switcher {
+  background: rgba(255, 255, 255, 0.45);
+}
+.mode-mentor .mode-switcher button.active {
+  background: #30483f;
+  color: #f1eee5;
+}
+.mode-mentor .primary {
+  background: #d46f4d;
+  color: #fff;
+}
+.mode-mentor .services {
+  background: #e2e9df;
+}
+.mode-mentor .record-stats div {
+  border-top-color: #d46f4d;
+}
+.mode-mentor .footer {
+  background: #d46f4d;
+  color: #fff8ef;
+}
+.mode-mentor .footer .eyebrow,
+.mode-mentor .footer-bottom span {
+  color: rgba(255, 248, 239, 0.74);
+}
+.mode-mentor .contact a {
+  color: #fff8ef;
+  border-bottom-color: rgba(255, 248, 239, 0.4);
+}
